@@ -1,5 +1,6 @@
 {
   "spellcheck": false,
   "useTab": false,
-  "readableLineLength": false
+  "readableLineLength": false,
+  "promptDelete": false
 }

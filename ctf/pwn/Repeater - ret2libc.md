@@ -23,7 +23,7 @@
 在程序启动时会启动动态链接器ld.so来读取程序的依赖信息
 然后**直接将libc映射到虚拟内存里面**(注意是虚拟内存)
 关于上面说的lazyload,他是用来**解析**函数地址的,而不管加载虚拟地址
-所以我们上面的操作可以是实现
+所以我们上面的操作可以是实现的
 *****
 我们可以直接用gdb查到got表里面各个函数的位置
 在开始运行后输入`got`指令就行了
@@ -38,7 +38,7 @@ GOT protection: Partial RELRO | Found 4 GOT entries passing the filter
 [0x404028] setbuf@GLIBC_2.2.5 -> 0x401050 ◂— endbr64
 [0x404030] read@GLIBC_2.2.5 -> 0x401060 ◂— endbr64
 ```
-注意前面方括号里面的才是我们想要的got表的实际地址,后面箭头指向的地址是got表储存的地址
+注意前面方括号里面的才是我们想要的got表的实际地址,后面箭头指向的地址是got表储存的地址(因为随机映射每次不同)
 
 然后需要用put来输出后面got表的地址,先找到puts函数在plt里的地址(注意,这里不是真正的puts,只是plt提供的跳板),这里使用gdb,直接用`p puts`就行
 还要将想输出的got表的地址放进put函数的参数里面,用ROPgadget找一个`pop rdi`的gadget就可以
@@ -137,6 +137,7 @@ libc.so是c标准库
 可以用下面的指令来修改libc文件
 ```shell
 cd ~/ctf
-patchelf --set-interpreter ./ld-2.31.so ./vuln 
-patchelf --replace-needed libc.so.6 libc-2.31.so ./vuln patchelf --set-rpath /home/fszz/ctf ./vuln
+patchelf --set-interpreter <目标ld文件> ./vuln 
+patchelf --replace-needed <目标so文件> libc-2.31.so ./vuln
+patchelf --set-rpath '$ORIGIN' ./vuln
 ```
