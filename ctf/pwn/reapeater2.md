@@ -3,7 +3,7 @@ buf : 1024
 write : 1088
 
 
-
+\*8
 跳转地址 8
 save rbp 8
 buf\[1024]
