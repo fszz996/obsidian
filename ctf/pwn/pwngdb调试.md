@@ -1,6 +1,6 @@
 打开出现的界面是`context` , 从上向下记录了
 1. rigisters 寄存器
-2. diaasm 汇编指令
+2. disasm 汇编指令
 3. stack 栈
 4. backstack 调用链
 
@@ -26,6 +26,7 @@
 - b \*<地址> -按照地址设置断点
 - delete 删除断点
 - monitor system_reset -重置程序
+- disas 反汇编
 
 # gdb远程调试
 启动启动脚本boot.sh
