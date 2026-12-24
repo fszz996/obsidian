@@ -1,24 +1,27 @@
 {
   "main": {
-    "id": "bb0b4146d204a6c0",
+    "id": "44d81ff6d352a7a7",
     "type": "split",
     "children": [
       {
-        "id": "4ca1c07f1960e5b4",
+        "id": "8f7530f0e5beabc6",
         "type": "tabs",
         "children": [
           {
-            "id": "90bad6689cd80088",
+            "id": "53dfa49ef9fbdff1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "其他/校园网网络拓扑.md",
+                "file": "其他/dns流量初步分析.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "校园网网络拓扑"
+              "title": "dns流量初步分析"
             }
           }
         ]
@@ -27,21 +30,21 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "048f7a47f83365e3",
+    "id": "0cdd1eced5e5fd3f",
     "type": "split",
     "children": [
       {
-        "id": "3e636deafd91a621",
+        "id": "8fe3925450236e9b",
         "type": "tabs",
         "children": [
           {
-            "id": "deeebde4abaad91d",
+            "id": "70bb31476b1275ae",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTime",
-                "autoReveal": true,
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -50,24 +53,24 @@
             }
           },
           {
-            "id": "336388681668e546",
+            "id": "7e10185379b528fb",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
                 "query": "",
-                "matchingCase": true,
+                "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "alphabetical"
+                "sortOrder": "byRelevance"
               },
               "icon": "lucide-search",
               "title": "搜索"
             }
           },
           {
-            "id": "f5feac96a33a3240",
+            "id": "d98487f6a1cb0d50",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -83,27 +86,28 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 300,
+    "collapsed": true
   },
   "right": {
-    "id": "8980cb1680273b3c",
+    "id": "bbfd36adfbc2e18f",
     "type": "split",
     "children": [
       {
-        "id": "de7d53e3a44e9f33",
+        "id": "dd2dfc2e69a1e494",
         "type": "tabs",
         "children": [
           {
-            "id": "5e8e61c9c12e252c",
+            "id": "24f178a5cf28b687",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ctf/pwn/Repeater revenge!!! -off by one.md",
-                "collapseAll": true,
-                "extraContext": true,
+                "file": "其他/dns流量初步分析.md",
+                "collapseAll": false,
+                "extraContext": false,
                 "sortOrder": "alphabetical",
-                "showSearch": true,
+                "showSearch": false,
                 "searchQuery": "",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
@@ -113,50 +117,21 @@
             }
           },
           {
-            "id": "9488b0b11a9cd3a8",
+            "id": "7845c49486a23673",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "ctf/pwn/Canary.md",
+                "file": "其他/dns流量初步分析.md",
                 "linksCollapsed": false,
-                "unlinkedCollapsed": false
+                "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
               "title": "出链"
             }
           },
           {
-            "id": "c08b30465d939560",
-            "type": "leaf",
-            "state": {
-              "type": "all-properties",
-              "state": {
-                "sortOrder": "frequency",
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-archive",
-              "title": "添加笔记属性"
-            }
-          },
-          {
-            "id": "c37e9e0430a3089f",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "file": "AI/K-means算法实现.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "大纲"
-            }
-          },
-          {
-            "id": "02b429b58a73adf5",
+            "id": "ca5387ba05799bc8",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -171,22 +146,40 @@
             }
           },
           {
-            "id": "4e6c040ee785df07",
+            "id": "f1cea1e49f1c338e",
             "type": "leaf",
             "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "5a64083a1d94deb6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "其他/dns流量初步分析.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -200,55 +193,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "90bad6689cd80088",
+  "active": "5a64083a1d94deb6",
   "lastOpenFiles": [
+    "AI/K-means算法实现.md",
     "其他/校园网网络拓扑.md",
-    "未命名.md",
-    "其他/dns流量初步分析.md",
     "其他/一些思考.md",
     "其他/关于网站禁止粘贴的应对.md",
-    "picturn in notes/Figure_1.png",
-    "AI/K-means算法实现.md",
-    "其他/计组/数据的表示.md",
-    "2026-07-20.md",
-    "其他/计组",
-    "未命名.base",
-    "2026-09-16.md",
-    "2026-10-16.md",
-    "picturn in notes/Pasted image 20261207144638.png",
-    "picturn in notes/Pasted image 20261207144438.png",
-    "ctf/pwn/Repeater - ret2libc.md",
-    "ctf/pwn/Dis-Terminus C.md",
-    "ctf/pwn/pwngdb调试.md",
-    "ctf/pwn/Stack Master Salute! -SROP.md",
-    "ctf/pwn/Repeater revenge!!! -off by one.md",
-    "ctf/pwn/reapeater2.md",
-    "ctf/pwn/库文件替换.md",
-    "ctf/pwn/Canary.md",
-    "ctf/pwn/Share interesting things.md",
-    "ctf/pwn/the ARMed stack.md",
-    "AI/claude.md",
-    "program language/汇编/寄存器-x86.md",
-    "program language/汇编/arm-thumb指令集.md",
-    "ctf/pwn/Introduce yourself.md",
-    "ctf/web/Get Post Universe.md",
-    "picturn in notes/Pasted image 20261115144013.png",
-    "picturn in notes",
-    "picturn in notes/Pasted image 20261025013505.png",
-    "picturn in notes/Pasted image 20261025170315.png",
-    "未命名 2.base",
-    "picturn in notes/Pasted image 20260722213624.png",
-    "program language",
-    "其他",
-    "ctf/web",
-    "ctf/新建文件夹",
-    "未命名 3.base",
-    "未命名 1.base",
-    "picturn in notes/Pasted image 20260720000123.png",
-    "未命名.canvas",
-    "picturn in notes/Pasted image 20260720224147.png",
-    "picturn in notes/Pasted image 20260720000847.png",
-    "未命名 2.canvas",
-    "未命名 1.canvas"
+    "其他/dns流量初步分析.md"
   ]
 }
