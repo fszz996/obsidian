@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "其他/dns流量初步分析.md",
+                "file": "其他/几何问题的概率证明法.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "dns流量初步分析"
+              "title": "几何问题的概率证明法"
             }
           }
         ]
@@ -86,8 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "bbfd36adfbc2e18f",
@@ -103,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "其他/dns流量初步分析.md",
+                "file": "其他/几何问题的概率证明法.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -122,7 +121,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "其他/dns流量初步分析.md",
+                "file": "其他/几何问题的概率证明法.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -165,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "其他/dns流量初步分析.md",
+                "file": "其他/几何问题的概率证明法.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -193,12 +192,25 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5a64083a1d94deb6",
+  "active": "53dfa49ef9fbdff1",
   "lastOpenFiles": [
-    "AI/K-means算法实现.md",
+    "picturn in notes/30db627d2d2f9556329175f9551ff0f4.jpg",
+    "其他/几何问题的概率证明法.md",
+    "未命名.md",
+    "2026-10-16.md",
+    "2026-09-16.md",
+    "2026-07-20.md",
+    "picturn in notes/Pasted image 20261221112126.png",
+    "picturn in notes/S2nFdyvE2ud8pza7Wy7cOaQZAKbHIJKnvupJpKeN_QCqn-5n_CNZNZrHnBy7d30me9uPli7X0dPkT2U67fMAcMHWj5_pu1BnYR2KMzecDCBH60AQrJUjEWlsYu821UDYHHHeYCWBvKNYOGpyJI2c-OT-l3m2vwhOWNCtdT8L7x0zAnoen914gYl2RI1jytFl.jpg",
+    "其他/关于网站禁止粘贴的应对.md",
+    "其他/计组/数据的表示.md",
     "其他/校园网网络拓扑.md",
     "其他/一些思考.md",
-    "其他/关于网站禁止粘贴的应对.md",
-    "其他/dns流量初步分析.md"
+    "其他/dns流量初步分析.md",
+    "AI/K-means算法.md",
+    "AI/K-means算法实现.md",
+    "AI/GNN.md",
+    "AI/claude.md",
+    "AI/CNN.md"
   ]
 }
